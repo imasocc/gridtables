@@ -1,0 +1,26 @@
+/*CSS Document for photocard collection chart*/
+
+body{
+	text-align: center;
+	font-family: Helvetica, Arial, sans-serif;
+}
+
+table{
+	border-collapse: collapse;
+	width: 70%;
+	margin: auto;
+}
+
+td, th{
+	border: 1px solid #750288;
+	padding: 8px;
+}
+
+tr:nth-child(even){
+	background-color: #dfc5fe;
+}
+
+caption{
+	font-weight: bold;
+	font-size: 1.5em;
+}
